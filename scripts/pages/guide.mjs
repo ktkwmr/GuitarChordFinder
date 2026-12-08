@@ -36,7 +36,7 @@ export default {
   <li><a href="#positions">Low, middle, and high positions</a></li>
   <li><a href="#reverse">Name a chord from a shape</a></li>
   <li><a href="#phone">On a phone</a></li>
-  <li><a href="#offline">Install the app and use it offline</a></li>
+  <li><a href="#install">Add it to your home screen</a></li>
 </ol></nav>
 
 <h2 id="quick">Find a chord in three steps</h2>
@@ -90,8 +90,8 @@ export default {
 </figure>
 <p>On a phone, the settings are at the top and the shapes below them. Scroll the fretboard in Shape → chord sideways to reach the higher frets.</p>
 
-<h2 id="offline">Install the app and use it offline</h2>
-<p>After the first visit, the app works without an internet connection. To add it to your home screen, on iPhone or iPad tap Share and then <b>Add to Home Screen</b>; on Android, choose <b>Install app</b> or <b>Add to Home screen</b> in the browser menu.</p>
+<h2 id="install">Add it to your home screen</h2>
+<p>To add it to your home screen, on iPhone or iPad tap Share and then <b>Add to Home Screen</b>; on Android, choose <b>Install app</b> or <b>Add to Home screen</b> in the browser menu.</p>
 <p>Next: <a href="../alternate-tunings/">alternate tunings explained</a>, or the chord charts for <a href="../dadgad-chords/">DADGAD</a>, <a href="../open-g-chords/">Open G</a>, and <a href="../open-d-and-drop-d-chords/">Drop D and Open D</a>.</p>
 `,
   },
@@ -111,7 +111,7 @@ export default {
   <li><a href="#positions">ロー・ミドル・ハイのポジション</a></li>
   <li><a href="#reverse">押さえ方からコード名を調べる</a></li>
   <li><a href="#phone">スマホで使う</a></li>
-  <li><a href="#offline">ホーム画面に追加してオフラインで使う</a></li>
+  <li><a href="#install">ホーム画面に追加する</a></li>
 </ol></nav>
 
 <h2 id="quick">3 ステップでコードを探す</h2>
@@ -165,8 +165,8 @@ export default {
 </figure>
 <p>スマホでは、上に設定、その下に押さえ方が表示されます。「押さえ方 → コード」の指板は、横にスクロールすると高いフレットまで使えます。</p>
 
-<h2 id="offline">ホーム画面に追加してオフラインで使う</h2>
-<p>一度開けば、インターネットに接続していなくても使えます。ホーム画面に追加するには、iPhone・iPad では共有ボタン →「<b>ホーム画面に追加</b>」、Android ではブラウザのメニューから「<b>アプリをインストール</b>」または「<b>ホーム画面に追加</b>」を選びます。</p>
+<h2 id="install">ホーム画面に追加する</h2>
+<p>ホーム画面に追加するには、iPhone・iPad では共有ボタン →「<b>ホーム画面に追加</b>」、Android ではブラウザのメニューから「<b>アプリをインストール</b>」または「<b>ホーム画面に追加</b>」を選びます。</p>
 <p>次に読む: <a href="../alternate-tunings/">変則チューニング入門</a>、コード表（<a href="../dadgad-chords/">DADGAD</a>・<a href="../open-g-chords/">オープン G</a>・<a href="../open-d-and-drop-d-chords/">ドロップ D とオープン D</a>）</p>
 `,
   },

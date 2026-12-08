@@ -33,8 +33,8 @@ const JA_URL = BASE_URL + "ja/";
 
 // Japanese text for search results and social media shares
 const TITLE = "Guitar Chord Finder – 変則チューニングのコードの押さえ方がわかる無料Webアプリ";
-const DESCRIPTION = "DADGAD・オープンG・オープンD・ドロップDなど、ギターの変則チューニングでのコードの押さえ方を、ロー・ミドル・ハイのポジションごとに探せる無料Webアプリ。音を鳴らして確かめたり、押さえ方からコード名を調べたりできます。登録不要・オフライン対応。";
-const OG_DESCRIPTION = "ギターの変則チューニング（DADGAD・オープンG・ドロップDなど）でのコードの押さえ方を探し、音で確かめられるWebアプリ。押さえ方からコード名も調べられます。無料・登録不要・オフライン対応。";
+const DESCRIPTION = "DADGAD・オープンG・オープンD・ドロップDなど、ギターの変則チューニングでのコードの押さえ方を、ロー・ミドル・ハイのポジションごとに探せる無料Webアプリ。音を鳴らして確かめたり、押さえ方からコード名を調べたりできます。登録不要。";
+const OG_DESCRIPTION = "ギターの変則チューニング（DADGAD・オープンG・ドロップDなど）でのコードの押さえ方を探し、音で確かめられるWebアプリ。押さえ方からコード名も調べられます。無料・登録不要。";
 const OG_IMAGE_ALT = "Guitar Chord Finder：DADGAD・オープンG・ドロップD・オープンD・自分で設定したチューニングのコードの押さえ方";
 const LD_DESCRIPTION = "ギターの変則チューニング（DADGAD・オープンG・ドロップDなど）でのコードの押さえ方を探し、押さえ方からコード名を調べられるWebアプリ。";
 
