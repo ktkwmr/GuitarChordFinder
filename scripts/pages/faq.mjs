@@ -38,10 +38,6 @@ const EN = [
     a: "Check that your device is not muted. On an iPhone, sound may not play when the silent switch is on. The first sound plays only after you tap a diagram or the Play button.",
   },
   {
-    q: "Does it work offline?",
-    a: "Yes. After you open the app once, it works without a connection. You can also add it to your home screen: on iPhone or iPad, tap Share and then Add to Home Screen; on Android, use the browser menu.",
-  },
-  {
     q: "A shape or chord name looks wrong.",
     a: 'Please tell us on <a href="https://github.com/ktkwmr/GuitarChordFinder/issues" rel="noopener">GitHub Issues</a> with the tuning, the chord, and the shape (for example <code>x 0 2 2 2 0</code>).',
   },
@@ -85,10 +81,6 @@ const JA = [
     a: "端末の消音や音量を確認してください。iPhone では、消音スイッチがオンだと鳴らないことがあります。最初の音は、ダイアグラムか再生ボタンを押してから鳴ります。",
   },
   {
-    q: "オフラインでも使えますか？",
-    a: "はい。一度開けば、インターネットに接続していなくても使えます。ホーム画面に追加することもできます。iPhone・iPad では共有ボタン →「ホーム画面に追加」、Android ではブラウザのメニューから追加します。",
-  },
-  {
     q: "押さえ方やコード名がおかしいときは？",
     a: '<a href="https://github.com/ktkwmr/GuitarChordFinder/issues" rel="noopener">GitHub の Issues</a> で、チューニング・コード・押さえ方（例: <code>x 0 2 2 2 0</code>）を添えてお知らせください。',
   },
@@ -104,7 +96,7 @@ export default {
     heading: "Frequently asked questions",
     nav: "FAQ",
     description:
-      "Answers to common questions about Guitar Chord Finder: supported tunings and chords, positions, missing shapes, reading the diagrams, naming a chord, sound, offline use, and privacy.",
+      "Answers to common questions about Guitar Chord Finder: supported tunings and chords, positions, missing shapes, reading the diagrams, naming a chord, sound, and privacy.",
     faq: EN,
     body: () => `<p class="lead">Short answers to common questions. For step-by-step instructions, see the <a href="../guide/">guide</a>.</p>\n${list(EN)}`,
   },
@@ -113,7 +105,7 @@ export default {
     heading: "よくある質問",
     nav: "よくある質問",
     description:
-      "Guitar Chord Finder についてのよくある質問。対応チューニングとコード、ポジション、押さえ方が表示されない理由、ダイアグラムの見方、コード名の調べ方、音、オフライン、プライバシーについて。",
+      "Guitar Chord Finder についてのよくある質問。対応チューニングとコード、ポジション、押さえ方が表示されない理由、ダイアグラムの見方、コード名の調べ方、音、プライバシーについて。",
     faq: JA,
     body: () => `<p class="lead">よくある質問への短い回答です。詳しい手順は<a href="../guide/">使い方ガイド</a>をご覧ください。</p>\n${list(JA)}`,
   },
