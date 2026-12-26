@@ -20,6 +20,7 @@ const img = (lang, name, alt, { half } = {}) => {
 
 export default {
   slug: "guide",
+  modified: "2026-12-08",
   en: {
     title: "How to Use Guitar Chord Finder: Complete Guide",
     heading: "How to use Guitar Chord Finder",

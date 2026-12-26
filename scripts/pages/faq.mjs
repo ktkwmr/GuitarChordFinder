@@ -7,7 +7,7 @@ const EN = [
   },
   {
     q: "Is anything sent to a server?",
-    a: 'No. The chord search, the chord names, and the sound all run in your browser. Your settings are saved only in your browser. See the <a href="../privacy/">privacy policy</a>.',
+    a: 'No. The chord search, the chord names, and the sound all run in your browser. Your settings are saved only in your browser. See the <a href="/privacy/#guitarchordfinder">privacy policy</a>.',
   },
   {
     q: "Which tunings can I use?",
@@ -50,7 +50,7 @@ const JA = [
   },
   {
     q: "何かサーバーに送られますか？",
-    a: 'いいえ。押さえ方の検索、コード名の判定、音の再生はすべてブラウザ内で行います。設定もブラウザ内にだけ保存します。詳しくは<a href="../privacy/">プライバシーポリシー</a>をご覧ください。',
+    a: 'いいえ。押さえ方の検索、コード名の判定、音の再生はすべてブラウザ内で行います。設定もブラウザ内にだけ保存します。詳しくは<a href="/ja/privacy/#guitarchordfinder">プライバシーポリシー</a>をご覧ください。',
   },
   {
     q: "どんなチューニングに対応していますか？",
@@ -90,6 +90,7 @@ const list = (items) => `<dl class="faq">\n${items.map((x) => `  <dt>${x.q}</dt>
 
 export default {
   slug: "faq",
+  modified: "2026-12-08",
   faq: true,
   en: {
     title: "Guitar Chord Finder FAQ",

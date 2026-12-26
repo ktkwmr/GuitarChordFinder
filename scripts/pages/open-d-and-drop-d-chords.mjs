@@ -10,6 +10,7 @@ const OPEN_TABLE = ["D", "D5", "Dsus4", "Dm", "Em", "F#m", "G", "Gmaj7", "A", "A
 
 export default {
   slug: "open-d-and-drop-d-chords",
+  modified: "2026-10-19",
   en: {
     title: "Drop D and Open D Chords: Charts with Diagrams",
     heading: "Drop D and Open D chord charts",

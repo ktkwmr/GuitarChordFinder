@@ -7,6 +7,7 @@ const TABLE = ["D5", "Dsus4", "D", "Dm", "Em7", "F#m", "G", "G/D", "Gmaj7", "A",
 
 export default {
   slug: "dadgad-chords",
+  modified: "2026-10-20",
   en: {
     title: "DADGAD Chords: Chart with Diagrams",
     heading: "DADGAD chord chart",

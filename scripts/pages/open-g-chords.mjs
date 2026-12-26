@@ -7,6 +7,7 @@ const TABLE = ["G", "G5", "G7", "C", "Cadd9", "D", "D7", "Em", "Em7", "Am", "Am7
 
 export default {
   slug: "open-g-chords",
+  modified: "2026-10-20",
   en: {
     title: "Open G Tuning Chords: Chart with Diagrams",
     heading: "Open G tuning chord chart",
