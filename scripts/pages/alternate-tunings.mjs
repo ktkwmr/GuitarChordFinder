@@ -54,6 +54,7 @@ ${rows}
 
 export default {
   slug: "alternate-tunings",
+  modified: "2026-10-20",
   en: {
     title: "Alternate Guitar Tunings Explained: Open, Drop, and DADGAD",
     heading: "Alternate guitar tunings explained",
