@@ -118,7 +118,7 @@
 | 9-7 | 保存 | — | |
 | 9-8 | アクセシビリティ | ✅ | |
 | 9-9 | 自動テスト | ❌ | ロジックは `chords.js` に分けたので、テストを足せる状態 |
-| 9-18 | 関連アプリへのリンク | ✅ | メイン機能の下の `<nav class="related">` に 2 つ（定義は webapp-baseline の `related-apps.json`、文言は `I18N` の `rel.*`） |
+| 9-18 | 関連アプリへのリンク | ✅ | メイン機能の下の `<nav class="related">` に 3 つ。つながりの強い Chord Transposer・Loop Trainer（定義は webapp-baseline の `related-apps.json`、`node scripts/related-apps.mjs` で写す）と、`/more-apps.js`（ktkwmr/ktkwmr.com）がランダムに選ぶほかのアプリ（2026-12-30） |
 
 ## 10. 記事
 
